@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ClockXtreme"
+rootProject.name = "CLOCK"
 include(":app")

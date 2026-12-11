@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.clockxtreme.alarm"
+    namespace = "com.umbender.clock"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.clockxtreme.alarm"
+        applicationId = "com.umbender.clock"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
