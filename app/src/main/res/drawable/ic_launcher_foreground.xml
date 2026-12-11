@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer dial ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,1 53.99,27 Z"
+        android:strokeWidth="3.6"
+        android:strokeColor="#E2E2E9" />
+
+    <!-- Cardinal hour marks -->
+    <path
+        android:pathData="M54,31.5 L54,36.5 M31.5,54 L36.5,54 M71.5,54 L76.5,54 M54,71.5 L54,76.5"
+        android:strokeWidth="2.8"
+        android:strokeColor="#E2E2E9"
+        android:strokeLineCap="round" />
+
+    <!-- Shadow line -->
+    <path
+        android:pathData="M54,56 L69,65"
+        android:strokeWidth="3.4"
+        android:strokeColor="#A8C7FA"
+        android:strokeLineCap="round" />
+
+    <!-- Gnomon blade -->
+    <path
+        android:fillColor="#A8C7FA"
+        android:pathData="M54,35 L46.5,56 L61.5,56 Z" />
+
+    <!-- Central pivot cutout -->
+    <path
+        android:fillColor="#111318"
+        android:pathData="M54,54 A2,2 0 1,1 53.99,54 Z" />
+</vector>
